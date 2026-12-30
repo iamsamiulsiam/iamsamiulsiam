@@ -89,6 +89,7 @@ public class Samiul extends ProblemSolver {
 | 🐝 **Integration Bee 2026** | Participant, DIU Mathematical Society calculus competition — certificate received |
 | 🔬 **NBTC, DIU** | Invited as **General Member** of the NanoBio Technology Center and shortlisted for a research-project interview |
 | 💻 **UTA Contest** | Competed in the DIU UTA Preliminary programming contest |
+| 🌐 **Networking & MikroTik Bootcamp** | Attended the **1-Day Networking & MikroTik Bootcamp** organized by **DIU IT Academy, Daffodil International University** — 23 October 2026; certificate of attendance received |
 | 🎓 **Higher Secondary** | Intermediate Science with **A+** — Dhaka College (1st year) → H.T. Imam Degree College (2nd year) |
 
 </div>
