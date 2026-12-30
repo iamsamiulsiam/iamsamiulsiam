@@ -30,7 +30,7 @@ My long-term direction is **Artificial Intelligence**, especially **Machine Lear
 | 📘 **Degree** | B.Sc. in Computer Science & Engineering |
 | 🗓️ **Current Semester** | 5th Semester — Spring 2027 |
 | ⭐ **Academic Result** | **4.00 SGPA** — Summer 2026 |
-| 🏫 **Previous Education** | Dhaka College — Intermediate Science (A+) |
+| 🏫 **Previous Education** | Intermediate Science (A+) — 1st year at **Dhaka College**, 2nd year at **H.T. Imam Degree College** |
 | 🧠 **Core Strength** | Algorithms, Data Structures & Problem Solving |
 | 🌱 **Currently Learning** | OOP in Java • Python • Competitive Programming |
 | 🤖 **Future Goal** | Machine Learning & Computer Vision Engineer |
@@ -84,12 +84,12 @@ public class Samiul extends ProblemSolver {
 | Achievement | Details |
 |:---:|:---|
 | 🥇 **Learn & Win Champion** | Champion of the orientation **'Learn & Win'** quiz at DIU |
-| 🏅 **Take-OFF Spring 2026** | **6th place** in the preliminary round (Slot A) — 4 problems solved, penalty 78 |
+| 🏅 **Take-OFF Spring 2026** | **6th place** in the preliminary round |
 | ⭐ **4.00 SGPA** | Perfect semester grade point average — Summer 2026 |
 | 🐝 **Integration Bee 2026** | Participant, DIU Mathematical Society calculus competition — certificate received |
 | 🔬 **NBTC, DIU** | Invited as **General Member** of the NanoBio Technology Center and shortlisted for a research-project interview |
 | 💻 **UTA Contest** | Competed in the DIU UTA Preliminary programming contest |
-| 🎓 **Dhaka College** | Intermediate Science completed with **A+** |
+| 🎓 **Higher Secondary** | Intermediate Science with **A+** — Dhaka College (1st year) → H.T. Imam Degree College (2nd year) |
 
 </div>
 
@@ -165,18 +165,18 @@ public class Samiul extends ProblemSolver {
 
 ## 🗺️ My Roadmap
 
-```mermaid
-flowchart LR
-    A["🧠 Algorithms &<br/>Problem Solving"] --> B["☕ OOP in Java<br/>+ Python"]
-    B --> C["🏗️ Software<br/>Development"]
-    C --> D["🤖 Machine<br/>Learning"]
-    D --> E["👁️ Computer Vision &<br/>Medical Image Analysis"]
-    style A fill:#0B1E4B,stroke:#00D4FF,color:#ffffff
-    style B fill:#0057B8,stroke:#00D4FF,color:#ffffff
-    style C fill:#0077CC,stroke:#00D4FF,color:#ffffff
-    style D fill:#0099DD,stroke:#00D4FF,color:#ffffff
-    style E fill:#00B4DB,stroke:#ffffff,color:#ffffff
-```
+<div align="center">
+
+| 🧠 Algorithms & Problem Solving | ➜ | ☕ OOP in Java + Python | ➜ | 🏗️ Software Development | ➜ | 🤖 Machine Learning | ➜ | 👁️ Computer Vision & Medical Image Analysis |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Now** | | **Now** | | **Next** | | **Then** | | **Goal** |
+
+</div>
+    
+    
+    
+    
+
 
 ---
 
