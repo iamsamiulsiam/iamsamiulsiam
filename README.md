@@ -104,3 +104,4 @@ public class Samiul {
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:123B7A,100:0B1026&height=110&section=footer" width="100%" alt="Footer"/>
 
 </div>
+<!-- about me -->
