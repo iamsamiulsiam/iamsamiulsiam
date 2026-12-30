@@ -84,11 +84,11 @@ public class Samiul extends ProblemSolver {
 | Achievement | Details |
 |:---:|:---|
 | 🥇 **Learn & Win Champion** | Champion of the orientation **'Learn & Win'** quiz at DIU |
-| 🏅 **Take-OFF Spring 2026** | **6th place** in the preliminary round |
+| 🏅 **Take-OFF Spring 2026** | **6th place** in the preliminary round, then competed in the **final round** |
 | ⭐ **4.00 SGPA** | Perfect semester grade point average — Summer 2026 |
 | 🐝 **Integration Bee 2026** | Participant, DIU Mathematical Society calculus competition — certificate received |
 | 🔬 **NBTC, DIU** | Invited as **General Member** of the NanoBio Technology Center and shortlisted for a research-project interview |
-| 💻 **UTA Contest** | Competed in the DIU UTA Preliminary programming contest |
+| 💻 **UTA Contest** | Competed in the DIU UTA Preliminary and **selected for the final round** |
 | 🌐 **Networking & MikroTik Bootcamp** | Attended the **1-Day Networking & MikroTik Bootcamp** organized by **DIU IT Academy, Daffodil International University** — 23 October 2026; certificate of attendance received |
 | 🎓 **Higher Secondary** | Intermediate Science with **A+** — Dhaka College (1st year) → H.T. Imam Degree College (2nd year) |
 
@@ -131,6 +131,10 @@ public class Samiul extends ProblemSolver {
 ![Code::Blocks](https://img.shields.io/badge/Code%3A%3ABlocks-41AD48?style=for-the-badge)
 ![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)
 ![AtCoder](https://img.shields.io/badge/AtCoder-222222?style=for-the-badge)
+
+**Networking**
+
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white) ![Computer Networking](https://img.shields.io/badge/Computer_Networking-0057B8?style=for-the-badge)
 
 **Exploring Next**
 
