@@ -157,6 +157,8 @@ public class Samiul extends ProblemSolver {
 - 🗂️ **Sort & organize** records for quick retrieval
 - 💾 **Persistent storage** through file handling
 
+🔗 **Repository:** https://github.com/iamsamiulsiam/phonebook-management-system · **Live demo:** https://iamsamiulsiam.github.io/phonebook-management-system/
+
 ### 🍽️ Meal Management System — Data Structures in Practice
 > A practical system applying **data structures, sorting and searching** to manage meals, members and expenses — built to master the fundamentals through real application.
 
