@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:0B1E4B,70:0057B8,100:00D4FF&height=300&section=header&text=Md.%20Samiul%20Islam&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20%26%20Engineering%20%7C%20Daffodil%20International%20University&descAlignY=56&descSize=19" width="100%" alt="Md. Samiul Islam"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:0B1E4B,70:0057B8,100:00D4FF&height=300&section=header&text=Md.%20Samiul%20Islam&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20and%20Engineering%20%7C%20Daffodil%20International%20University&descAlignY=56&descSize=19" width="100%" alt="Md. Samiul Islam"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=900&lines=Competitive+Programmer+%7C+Problem+Solver;Building+strong+foundations+in+Algorithms+%26+OOP;Learning+Java+%2B+Python%2C+one+problem+at+a+time;Future+Machine+Learning+%26+Computer+Vision+Engineer;Programming+first.+Then+AI." alt="Typing introduction"/>
 
